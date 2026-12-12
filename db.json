@@ -1,9 +1,9 @@
 {
   "users": [
     {
-      "name": "Arjun",
-      "email": "arjunkishnanps3@gmail.com",
-      "password": "123456",
+      "name": "admin",
+      "email": "admin@civic.com",
+      "password": "admin123",
       "role": "admin",
       "id": 1,
       "status": "Active",
